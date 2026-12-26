@@ -1,0 +1,28 @@
+.sidebar {
+    width: 240px;
+    background-color: #F0F2F5;
+    padding: 20px 15px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    margin-bottom: 8px;
+}
+
+.sidebar li a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 12px;
+    color: #222735;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.sidebar li a.active {
+    background-color: #1555D5;
+    color: #FFFFFF;
+}

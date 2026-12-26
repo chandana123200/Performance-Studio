@@ -6,3 +6,4 @@ venv/
 .venv/
 dist/
 .pytest_cache/
+backend/data/users/users.json
